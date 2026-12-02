@@ -1,0 +1,1610 @@
+{
+  "schema": "errorlab-import-v1",
+  "records": [
+    {
+      "kind": "errors",
+      "title": "------- of how to use the kit will be available for first-time users on our Web site.",
+      "body": "------- of how to use the kit will be available for first-time users on our Web site.\n(A) Demonstrates\n(B) Demonstrating\n(C) Demonstrated\n(D) Demonstrations",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "01",
+      "mine": "",
+      "answer": "D",
+      "result": "헷갈린 정답",
+      "reason": "주어 자리이며 demonstrations of 구조가 적절하다. 최초 선택은 불명확하다.",
+      "detail1": "명사 자리",
+      "note": "첨부 9125; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "명사 자리"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "Upon -------, please make the payment to our courier.",
+      "body": "Upon -------, please make the payment to our courier.\n(A) deliver\n(B) delivery\n(C) delivers\n(D) delivered",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "7",
+      "mine": "B",
+      "answer": "B",
+      "result": "헷갈린 정답",
+      "reason": "upon은 전치사이며 delivery는 명사이다.",
+      "detail1": "명사 자리",
+      "note": "첨부 9126; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "명사 자리"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "The manufacturing plant in Asan will be ------- next month as soon as construction is complete.",
+      "body": "The manufacturing plant in Asan will be ------- next month as soon as construction is complete.\n(A) operational\n(B) operation\n(C) operates\n(D) operate",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "03",
+      "mine": "A",
+      "answer": "A",
+      "result": "헷갈린 정답",
+      "reason": "will be 뒤 상태를 나타내는 형용사 operational.",
+      "detail1": "보어와 5형식",
+      "note": "첨부 9127; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "보어와 5형식"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "The goal of our publication is to provide ------- to students who want to study overseas.",
+      "body": "The goal of our publication is to provide ------- to students who want to study overseas.\n(A) to assist\n(B) assisting\n(C) assistance\n(D) assist",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "4",
+      "mine": "D",
+      "answer": "C",
+      "result": "오답",
+      "reason": "provide의 목적어는 assistance. to provide 전체는 주격보어이다.",
+      "detail1": "명사 자리",
+      "note": "첨부 9128; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "명사 자리"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "Many rail travelers ------- Westerch Station’s layout confusing.",
+      "body": "Many rail travelers ------- Westerch Station’s layout confusing.\n(A) agree\n(B) take\n(C) look\n(D) find",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "5",
+      "mine": "C",
+      "answer": "D",
+      "result": "오답",
+      "reason": "find + 목적어 + 형용사 보어. layout이 confusing하다고 여기다.",
+      "detail1": "보어와 5형식",
+      "note": "첨부 9129; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "보어와 5형식"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "Only authorized employees have ------- to the file folders marked “Confidential.”",
+      "body": "Only authorized employees have ------- to the file folders marked “Confidential.”\n(A) access\n(B) accesses\n(C) accessing\n(D) accessible",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "5",
+      "mine": "B",
+      "answer": "A",
+      "result": "오답",
+      "reason": "have access to: 접근 권한이 있다. access는 이 의미에서 불가산.",
+      "detail1": "가산·불가산 명사",
+      "note": "첨부 9130; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "가산·불가산 명사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "Improvements in the manufacturing process resulted in greater ------- in the production of wood furniture.",
+      "body": "Improvements in the manufacturing process resulted in greater ------- in the production of wood furniture.\n(A) consistency\n(B) consisting\n(C) consistently\n(D) consistent",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "",
+      "mine": "D",
+      "answer": "A",
+      "result": "오답",
+      "reason": "greater는 형용사 비교급이며 뒤에 명사 consistency가 필요하다.",
+      "detail1": "명사 자리",
+      "note": "첨부 9131; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "명사 자리"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "The content on this Web site may not be used or reproduced without our written -------.",
+      "body": "The content on this Web site may not be used or reproduced without our written -------.\n(A) consents\n(B) consent\n(C) consented\n(D) consentingly",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "8",
+      "mine": "A",
+      "answer": "B",
+      "result": "오답",
+      "reason": "written consent는 서면 동의이며 이 문맥에서 불가산이다.",
+      "detail1": "가산·불가산 명사",
+      "note": "첨부 9131; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "가산·불가산 명사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "Mr. Tulloch hopes to convince ------- to support his new construction project by the harbor.",
+      "body": "Mr. Tulloch hopes to convince ------- to support his new construction project by the harbor.\n(A) investors\n(B) investments\n(C) invests\n(D) invested",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "3",
+      "mine": "B",
+      "answer": "A",
+      "result": "오답",
+      "reason": "convince + 사람 + to V. 투자 자체가 아니라 투자자를 설득한다.",
+      "detail1": "사람 명사와 의미",
+      "note": "첨부 9132; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "사람 명사와 의미"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "Payment for monthly parking vouchers can be made by automatic withdrawal from a bank -------.",
+      "body": "Payment for monthly parking vouchers can be made by automatic withdrawal from a bank -------.\n(A) accounted\n(B) account\n(C) accountable\n(D) accounting",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "6",
+      "mine": "D",
+      "answer": "B",
+      "result": "오답",
+      "reason": "a bank account는 은행 계좌. accounting은 회계라는 불가산 명사.",
+      "detail1": "가산·불가산 명사",
+      "note": "첨부 9133; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "가산·불가산 명사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "The department head keeps a comprehensive file on each ------- that he is responsible for.",
+      "body": "The department head keeps a comprehensive file on each ------- that he is responsible for.\n(A) individuality\n(B) individual\n(C) individualism\n(D) individually",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "7",
+      "mine": "B",
+      "answer": "B",
+      "result": "헷갈린 정답",
+      "reason": "each + 단수 가산 명사. 담당하는 개인이라는 의미.",
+      "detail1": "사람 명사와 의미",
+      "note": "첨부 9133; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "사람 명사와 의미"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "Through groundbreaking ------- on hospital services, Dr. Chan has redefined the basic concept of patient care.",
+      "body": "Through groundbreaking ------- on hospital services, Dr. Chan has redefined the basic concept of patient care.\n(A) research\n(B) survey\n(C) project\n(D) approach",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "8",
+      "mine": "A",
+      "answer": "A",
+      "result": "헷갈린 정답",
+      "reason": "research는 불가산. 나머지 단수 가산 명사는 이 구조에서 한정사가 필요하다.",
+      "detail1": "가산·불가산 명사",
+      "note": "첨부 9133; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "가산·불가산 명사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "Parry Travel and XR Travel Services charge two very different ------- for similar vacation packages.",
+      "body": "Parry Travel and XR Travel Services charge two very different ------- for similar vacation packages.\n(A) price\n(B) pricing\n(C) prices\n(D) to price",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "3",
+      "mine": "B",
+      "answer": "C",
+      "result": "오답",
+      "reason": "two + 복수 가산 명사 prices.",
+      "detail1": "가산·불가산 명사",
+      "note": "첨부 9134; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "가산·불가산 명사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "The Baileyshire city government issued an ------- that the cold temperatures could cause ice to form on roadways.",
+      "body": "The Baileyshire city government issued an ------- that the cold temperatures could cause ice to form on roadways.\n(A) advice\n(B) advised\n(C) adviser\n(D) advisory",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "6",
+      "mine": "A",
+      "answer": "D",
+      "result": "오답",
+      "reason": "an advisory는 주의보. advice는 불가산, adviser는 사람.",
+      "detail1": "가산·불가산 명사",
+      "note": "첨부 9134; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "가산·불가산 명사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "One reason that the economy of the country is doing so well is that people now have more discretionary funds at their -------.",
+      "body": "One reason that the economy of the country is doing so well is that people now have more discretionary funds at their -------.\n(A) dispose\n(B) disposing\n(C) disposal\n(D) disposes",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "",
+      "mine": "C",
+      "answer": "C",
+      "result": "헷갈린 정답",
+      "reason": "at one’s disposal: 마음대로 사용할 수 있는.",
+      "detail1": "고정 표현",
+      "note": "첨부 9134; 정답은 표시 또는 문법 해설로 확인",
+      "tags": [
+        "고정 표현"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "The engineering team’s productivity improved",
+      "mean": "정도부사와 동사 수식",
+      "body": "The engineering team’s productivity improved ------- once its members began using standing desks.\n(A) slightly\n(B) quite\n(C) fairly\n(D) closely",
+      "answer": "A",
+      "reason": "slightly는 improved를 직접 수식한다. quite와 fairly는 이 문맥에서 단독으로 improved 뒤에 쓰기 부적절하고 closely는 의미가 맞지 않는다.",
+      "part": "5",
+      "tags": [
+        "정도부사와 동사 수식"
+      ],
+      "number": "2",
+      "mine": "B",
+      "result": "오답",
+      "book": "",
+      "test": "",
+      "note": "스탠딩 데스크를 사용하기 시작하자 생산성이 약간 향상되었다. / 첨부 이미지의 수정 표시 기준. 개인적 오답 원인은 확인되지 않음."
+    },
+    {
+      "kind": "errors",
+      "title": "According to the assignment sheet, Ben Daigle is",
+      "mean": "시간부사와 시제",
+      "body": "According to the assignment sheet, Ben Daigle is ------- working on an article about ocean pollution.\n(A) recently\n(B) currently\n(C) eventually\n(D) formerly",
+      "answer": "B",
+      "reason": "is working은 현재진행형이며 currently가 현재 진행 중인 상황에 적합하다.",
+      "part": "5",
+      "tags": [
+        "시간부사와 시제"
+      ],
+      "number": "4",
+      "mine": "A",
+      "result": "오답",
+      "book": "",
+      "test": "",
+      "note": "과제표에 따르면 현재 해양 오염에 관한 기사를 작성 중이다. / 첨부 이미지의 수정 표시 기준. 개인적 오답 원인은 확인되지 않음."
+    },
+    {
+      "kind": "errors",
+      "title": "In order to expand its presence in the music industry, TTL Records shifted its marketing strategy",
+      "mean": "변화 동사와 부사 연어",
+      "body": "In order to expand its presence in the music industry, TTL Records shifted its marketing strategy -------.\n(A) fairly\n(B) therefore\n(C) presently\n(D) dramatically",
+      "answer": "D",
+      "reason": "shifted는 과거의 전략 변경을 나타내며 dramatically는 변화의 정도를 자연스럽게 나타낸다.",
+      "part": "5",
+      "tags": [
+        "변화 동사와 부사 연어"
+      ],
+      "number": "8",
+      "mine": "C",
+      "result": "오답",
+      "book": "",
+      "test": "",
+      "note": "음악 산업에서 입지를 확대하기 위해 마케팅 전략을 대폭 변경했다. / 첨부 이미지의 수정 표시 기준. 개인적 오답 원인은 확인되지 않음."
+    },
+    {
+      "kind": "errors",
+      "title": "Dr. Atwell volunteered to examine the patient who was waiting in the emergency room -------.",
+      "mean": "재귀대명사",
+      "body": "Dr. Atwell volunteered to examine the patient who was waiting in the emergency room -------.\n(A) her\n(B) she\n(C) her own\n(D) herself",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "4",
+      "mine": "C",
+      "answer": "D",
+      "result": "오답",
+      "reason": "herself는 강조 용법으로 생략 가능하다. her own은 이 문맥에서 직접 행동한다는 의미를 나타내지 못한다.",
+      "detail1": "volunteered to examine + 목적어 + 강조 재귀대명사",
+      "note": "첨부 IMG_9135.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음.",
+      "tags": [
+        "재귀대명사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "Ms. Collins asked that all inquiries regarding the company’s recall policy be forwarded to -------.",
+      "mean": "대명사 격",
+      "body": "Ms. Collins asked that all inquiries regarding the company’s recall policy be forwarded to -------.\n(A) she\n(B) her\n(C) hers\n(D) herself",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "8",
+      "mine": "D",
+      "answer": "B",
+      "result": "오답",
+      "reason": "전치사 to의 목적어이며 that절 주어 inquiries와 동일 대상이 아니므로 her가 적절하다.",
+      "detail1": "ask that S + 동사원형; be forwarded to + 목적격",
+      "note": "첨부 IMG_9135.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음.",
+      "tags": [
+        "대명사 격"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "The packages in this shipment should be handled with care, as ------- contain fragile goods.",
+      "mean": "부정대명사 수 일치",
+      "body": "The packages in this shipment should be handled with care, as ------- contain fragile goods.\n(A) each\n(B) such\n(C) everything\n(D) many",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "2",
+      "mine": "C",
+      "answer": "D",
+      "result": "오답",
+      "reason": "many는 many packages를 대신하며 복수 동사 contain과 일치한다. each와 everything은 단수이다.",
+      "detail1": "as + S + V; many + 복수 동사",
+      "note": "첨부 IMG_9136.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음.",
+      "tags": [
+        "부정대명사 수 일치"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "If ------- of its doors do not close fully, the train will be unable to depart.",
+      "mean": "부정대명사 수 일치",
+      "body": "If ------- of its doors do not close fully, the train will be unable to depart.\n(A) none\n(B) every\n(C) anything\n(D) any",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "7",
+      "mine": "A",
+      "answer": "D",
+      "result": "오답",
+      "reason": "any는 조건절에서 하나라도라는 의미이다. none과 do not의 조합은 의도한 의미와 다르다.",
+      "detail1": "if any of + 복수명사 + 복수 동사",
+      "note": "첨부 IMG_9137.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음.",
+      "tags": [
+        "부정대명사 수 일치"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "The job posting has attracted several hundred applicants, but ------- have the required qualifications.",
+      "mean": "부정대명사 수 일치",
+      "body": "The job posting has attracted several hundred applicants, but ------- have the required qualifications.\n(A) much\n(B) few\n(C) nobody\n(D) whoever",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "8",
+      "mine": "C",
+      "answer": "B",
+      "result": "오답",
+      "reason": "few는 복수이며 거의 없다는 뜻으로 but 뒤 문맥에 맞는다. nobody는 단수이다.",
+      "detail1": "few + 복수 동사",
+      "note": "첨부 IMG_9137.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음.",
+      "tags": [
+        "부정대명사 수 일치"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "The author ------- agrees that the film adaptation is better than the original novel.",
+      "mean": "재귀대명사",
+      "body": "The author ------- agrees that the film adaptation is better than the original novel.\n(A) himself\n(B) him\n(C) his\n(D) he",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "2",
+      "mine": "A",
+      "answer": "A",
+      "result": "헷갈린 정답",
+      "reason": "himself는 주어를 강조하며 생략 가능하다.",
+      "detail1": "S + 강조 재귀대명사 + V",
+      "note": "첨부 IMG_9138.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음. 별표를 헷갈린 정답 표시로 해석함.",
+      "tags": [
+        "재귀대명사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "------- who wish to work remotely may apply to do so by e-mailing Human Resources.",
+      "mean": "부정대명사 수 일치",
+      "body": "------- who wish to work remotely may apply to do so by e-mailing Human Resources.\n(A) Either\n(B) Them\n(C) Anyone\n(D) Those",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "3",
+      "mine": "D",
+      "answer": "D",
+      "result": "헷갈린 정답",
+      "reason": "Those는 복수이며 관계절 wish와 일치한다. Anyone은 wishes가 필요하다.",
+      "detail1": "Those who + 복수 동사; do so는 work remotely를 대신함",
+      "note": "첨부 IMG_9138.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음. 별표를 헷갈린 정답 표시로 해석함.",
+      "tags": [
+        "부정대명사 수 일치"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "If suppliers’ prices continue to rise, ------- must rise as well in order to maintain profitability.",
+      "mean": "소유대명사",
+      "body": "If suppliers’ prices continue to rise, ------- must rise as well in order to maintain profitability.\n(A) we\n(B) us\n(C) ours\n(D) ourselves",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "8",
+      "mine": "A",
+      "answer": "C",
+      "result": "오답",
+      "reason": "ours는 our prices를 대신한다. 가격이 올라야 한다는 문맥이다.",
+      "detail1": "소유대명사 = 소유격 + 명사",
+      "note": "첨부 IMG_9139.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음.",
+      "tags": [
+        "소유대명사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "The new president of Dinla Consulting takes an ------- role in its day-to-day operations.",
+      "mean": "형용사 품사",
+      "body": "The new president of Dinla Consulting takes an ------- role in its day-to-day operations.\n(A) activate\n(B) actively\n(C) active\n(D) activation",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "17",
+      "mine": "C",
+      "answer": "C",
+      "result": "헷갈린 정답",
+      "reason": "관사와 명사 사이에서 role을 수식하는 형용사 active가 적절하다.",
+      "detail1": "take an active role in",
+      "note": "첨부 IMG_9140.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음. 별표를 헷갈린 정답 표시로 해석함.",
+      "tags": [
+        "형용사 품사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "------- laboratory equipment should be labeled upon arrival at the lab.",
+      "mean": "수량 한정사",
+      "body": "------- laboratory equipment should be labeled upon arrival at the lab.\n(A) Both\n(B) All\n(C) Every\n(D) Many",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "18",
+      "mine": "B",
+      "answer": "B",
+      "result": "헷갈린 정답",
+      "reason": "equipment는 불가산 명사이므로 All이 적절하다.",
+      "detail1": "all + 불가산 또는 복수 명사",
+      "note": "첨부 IMG_9141.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음. 별표를 헷갈린 정답 표시로 해석함.",
+      "tags": [
+        "수량 한정사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "------- city cafés purchase the ingredients for their menus from local farms.",
+      "mean": "수량 한정사",
+      "body": "------- city cafés purchase the ingredients for their menus from local farms.\n(A) The most\n(B) Almost\n(C) Most\n(D) Most of",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "6",
+      "mine": "D",
+      "answer": "C",
+      "result": "오답",
+      "reason": "Most는 복수명사를 직접 수식한다. Most of 뒤에는 특정 집단을 나타내는 한정사 또는 대명사가 필요하다.",
+      "detail1": "most + N; most of the + N; almost all + N",
+      "note": "첨부 IMG_9142.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음.",
+      "tags": [
+        "수량 한정사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "The range of programs that the community center can offer is ------- on the amount of funding it receives from the city.",
+      "mean": "형용사 품사",
+      "body": "The range of programs that the community center can offer is ------- on the amount of funding it receives from the city.\n(A) depended\n(B) dependable\n(C) depend\n(D) dependent",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "2",
+      "mine": "C",
+      "answer": "D",
+      "result": "오답",
+      "reason": "is 뒤 주격보어로 dependent가 필요하며 dependent on은 ~에 달려 있다는 뜻이다.",
+      "detail1": "be dependent on; depend on",
+      "note": "첨부 IMG_9143.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음.",
+      "tags": [
+        "형용사 품사"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "Among the bidders for the town improvement initiative, Neuro Construction is the ------- winner.",
+      "mean": "형용사 어휘",
+      "body": "Among the bidders for the town improvement initiative, Neuro Construction is the ------- winner.\n(A) like\n(B) liken\n(C) likely\n(D) likeness",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "6",
+      "mine": "C",
+      "answer": "C",
+      "result": "헷갈린 정답",
+      "reason": "likely는 형용사로 가능성이 높은이라는 뜻이며 winner를 수식한다.",
+      "detail1": "the likely winner; -ly로 끝나는 형용사",
+      "note": "첨부 IMG_9143.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음. 별표를 헷갈린 정답 표시로 해석함.",
+      "tags": [
+        "형용사 어휘"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "Because the IT development education industry looks -------, there has been a lot of investment there.",
+      "mean": "형용사 어휘",
+      "body": "Because the IT development education industry looks -------, there has been a lot of investment there.\n(A) promising\n(B) missing\n(C) detailed\n(D) custom",
+      "book": "",
+      "test": "",
+      "part": "5",
+      "number": "7",
+      "mine": "C",
+      "answer": "A",
+      "result": "오답",
+      "reason": "투자가 많이 이루어졌다는 문맥에서 유망한이라는 promising이 적절하다.",
+      "detail1": "look + 형용사 보어",
+      "note": "첨부 IMG_9144.jpeg; 정답은 교정 표시 또는 교재 해설과 문법 검토 기준. 개인적 오답 원인은 확인되지 않음.",
+      "tags": [
+        "형용사 어휘"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "명사 자리",
+      "body": "------- of the revised guidelines will begin on Monday.\n(A) Distribute\n(B) Distribution\n(C) Distributed\n(D) Distributes",
+      "answer": "B",
+      "part": "5",
+      "reason": "주어 명사 Distribution",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "명사 자리"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "명사 자리",
+      "body": "The team hopes to provide ------- to new employees.\n(A) assist\n(B) assisted\n(C) assistance\n(D) to assist",
+      "answer": "C",
+      "part": "5",
+      "reason": "provide의 목적어 명사",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "명사 자리"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "명사 자리",
+      "body": "The changes resulted in greater ------- across departments.\n(A) efficient\n(B) efficiently\n(C) efficiency\n(D) efficiencies are",
+      "answer": "C",
+      "part": "5",
+      "reason": "greater 뒤 명사 efficiency",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "명사 자리"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "명사 자리",
+      "body": "Upon ------- of the invoice, contact our office.\n(A) receive\n(B) received\n(C) receives\n(D) receipt",
+      "answer": "D",
+      "part": "5",
+      "reason": "전치사 upon 뒤 명사 receipt",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "명사 자리"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "명사 자리",
+      "body": "The ------- of the equipment took two hours.\n(A) installation\n(B) install\n(C) installed\n(D) installs",
+      "answer": "A",
+      "part": "5",
+      "reason": "the와 of 사이 명사",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "명사 자리"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "보어와 5형식",
+      "body": "The new facility will be ------- by June.\n(A) operation\n(B) operational\n(C) operate\n(D) operates",
+      "answer": "B",
+      "part": "5",
+      "reason": "be 뒤 상태 형용사",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "보어와 5형식"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "보어와 5형식",
+      "body": "Customers ------- the revised instructions confusing.\n(A) look\n(B) agree\n(C) find\n(D) arrive",
+      "answer": "C",
+      "part": "5",
+      "reason": "find + O + OC",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "보어와 5형식"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "보어와 5형식",
+      "body": "The update made the system more -------.\n(A) reliability\n(B) reliably\n(C) rely\n(D) reliable",
+      "answer": "D",
+      "part": "5",
+      "reason": "make + O + 형용사",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "보어와 5형식"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "보어와 5형식",
+      "body": "The office will remain ------- during repairs.\n(A) closed\n(B) closure\n(C) closing it\n(D) closes",
+      "answer": "A",
+      "part": "5",
+      "reason": "remain 뒤 상태 보어",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "보어와 5형식"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "보어와 5형식",
+      "body": "The committee considers the proposal -------.\n(A) acceptably\n(B) acceptance\n(C) acceptable\n(D) accept",
+      "answer": "C",
+      "part": "5",
+      "reason": "consider + O + 형용사",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "보어와 5형식"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "가산·불가산 명사",
+      "body": "Please obtain written ------- before copying the report.\n(A) consent\n(B) consenting\n(C) consented\n(D) consenting to",
+      "answer": "A",
+      "part": "5",
+      "reason": "written consent",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "가산·불가산 명사"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "가산·불가산 명사",
+      "body": "The store offers three different ------- for the same service.\n(A) pricing\n(B) price\n(C) prices\n(D) priced",
+      "answer": "C",
+      "part": "5",
+      "reason": "three + 복수 명사",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "가산·불가산 명사"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "가산·불가산 명사",
+      "body": "The agency issued an ------- about severe weather.\n(A) advice\n(B) advisory\n(C) advising\n(D) advise",
+      "answer": "B",
+      "part": "5",
+      "reason": "an advisory",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "가산·불가산 명사"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "가산·불가산 명사",
+      "body": "The laboratory conducted extensive ------- on the material.\n(A) experiment\n(B) study\n(C) project\n(D) research",
+      "answer": "D",
+      "part": "5",
+      "reason": "무관사 불가산 research",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "가산·불가산 명사"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "가산·불가산 명사",
+      "body": "Please transfer the funds to a bank -------.\n(A) accounting\n(B) accountable\n(C) account\n(D) accounted",
+      "answer": "C",
+      "part": "5",
+      "reason": "a bank account",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "가산·불가산 명사"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "사람 명사와 의미",
+      "body": "The director persuaded several ------- to fund the project.\n(A) investments\n(B) investors\n(C) investing\n(D) invested",
+      "answer": "B",
+      "part": "5",
+      "reason": "설득 대상은 사람",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "사람 명사와 의미"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "사람 명사와 의미",
+      "body": "Each ------- must present a valid identification card.\n(A) applicant\n(B) applicability\n(C) applicable\n(D) apply",
+      "answer": "A",
+      "part": "5",
+      "reason": "each + 사람 단수 명사",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "사람 명사와 의미"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "사람 명사와 의미",
+      "body": "The company hired an experienced ------- to review its accounts.\n(A) accounting\n(B) accountable\n(C) accountant\n(D) account",
+      "answer": "C",
+      "part": "5",
+      "reason": "채용 대상은 사람",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "사람 명사와 의미"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "사람 명사와 의미",
+      "body": "The manager asked the ------- to submit their résumés.\n(A) applications\n(B) applicable\n(C) apply\n(D) applicants",
+      "answer": "D",
+      "part": "5",
+      "reason": "이력서를 제출하는 사람",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "사람 명사와 의미"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "사람 명사와 의미",
+      "body": "The receptionist directed each ------- to the waiting area.\n(A) visit\n(B) visitor\n(C) visitation\n(D) visited",
+      "answer": "B",
+      "part": "5",
+      "reason": "안내 대상은 방문객",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "사람 명사와 의미"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "고정 표현",
+      "body": "All meeting rooms are at your ------- throughout the event.\n(A) dispose\n(B) disposal\n(C) disposed\n(D) disposes",
+      "answer": "B",
+      "part": "5",
+      "reason": "at your disposal",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "고정 표현"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "고정 표현",
+      "body": "Staff members have ------- to the online database.\n(A) accessible\n(B) accessing\n(C) access\n(D) accessed",
+      "answer": "C",
+      "part": "5",
+      "reason": "have access to",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "고정 표현"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "고정 표현",
+      "body": "Payment is due upon ------- of the goods.\n(A) delivery\n(B) deliver\n(C) delivered\n(D) delivers",
+      "answer": "A",
+      "part": "5",
+      "reason": "upon delivery",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "고정 표현"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "고정 표현",
+      "body": "The documents cannot be shared without prior -------.\n(A) approve\n(B) approved\n(C) approves\n(D) approval",
+      "answer": "D",
+      "part": "5",
+      "reason": "without prior approval",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "고정 표현"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "고정 표현",
+      "body": "The company is in ------- of a new supplier.\n(A) searches\n(B) searched\n(C) search\n(D) searching for",
+      "answer": "C",
+      "part": "5",
+      "reason": "in search of",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "고정 표현"
+      ],
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "정도부사와 동사 수식 연습 1",
+      "mean": "정도부사와 동사 수식",
+      "body": "The error rate decreased ------- after the update.\n(A) slightly\n(B) quite\n(C) fairly\n(D) near",
+      "answer": "A",
+      "reason": "slightly는 감소 정도를 수식한다.",
+      "part": "5",
+      "tags": [
+        "정도부사와 동사 수식"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "정도부사와 동사 수식 연습 2",
+      "mean": "정도부사와 동사 수식",
+      "body": "The revised instructions are ------- clear.\n(A) clarity\n(B) fairly\n(C) clearable\n(D) clarify",
+      "answer": "B",
+      "reason": "fairly는 형용사 clear를 수식한다.",
+      "part": "5",
+      "tags": [
+        "정도부사와 동사 수식"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "정도부사와 동사 수식 연습 3",
+      "mean": "정도부사와 동사 수식",
+      "body": "The technician adjusted the settings ------- to avoid damaging the device.\n(A) slight\n(B) carefulness\n(C) carefully\n(D) careful",
+      "answer": "C",
+      "reason": "carefully는 조정하는 방식을 나타낸다.",
+      "part": "5",
+      "tags": [
+        "정도부사와 동사 수식"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "정도부사와 동사 수식 연습 4",
+      "mean": "정도부사와 동사 수식",
+      "body": "The new printer operates ------- quietly.\n(A) quietness\n(B) quiet\n(C) quieten\n(D) quite",
+      "answer": "D",
+      "reason": "quite는 부사 quietly를 수식한다.",
+      "part": "5",
+      "tags": [
+        "정도부사와 동사 수식"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "정도부사와 동사 수식 연습 5",
+      "mean": "정도부사와 동사 수식",
+      "body": "Customer satisfaction improved ------- following the training program.\n(A) considerably\n(B) considerable\n(C) consideration\n(D) consider",
+      "answer": "A",
+      "reason": "considerably는 향상 정도를 나타내는 부사다.",
+      "part": "5",
+      "tags": [
+        "정도부사와 동사 수식"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "시간부사와 시제 연습 1",
+      "mean": "시간부사와 시제",
+      "body": "The office is ------- accepting applications; the deadline is next Friday.\n(A) formerly\n(B) currently\n(C) yesterday\n(D) ago",
+      "answer": "B",
+      "reason": "현재 접수 중이라는 문맥에 currently가 맞다.",
+      "part": "5",
+      "tags": [
+        "시간부사와 시제"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "시간부사와 시제 연습 2",
+      "mean": "시간부사와 시제",
+      "body": "The warehouse was ------- used as a factory before its conversion in 2020.\n(A) tomorrow\n(B) next\n(C) formerly\n(D) soon",
+      "answer": "C",
+      "reason": "formerly는 과거 용도를 나타낸다.",
+      "part": "5",
+      "tags": [
+        "시간부사와 시제"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "시간부사와 시제 연습 3",
+      "mean": "시간부사와 시제",
+      "body": "The committee has ------- approved the proposal, so implementation can begin now.\n(A) tomorrow\n(B) next week\n(C) ago\n(D) recently",
+      "answer": "D",
+      "reason": "recently는 현재완료와 자연스럽게 결합한다.",
+      "part": "5",
+      "tags": [
+        "시간부사와 시제"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "시간부사와 시제 연습 4",
+      "mean": "시간부사와 시제",
+      "body": "The repairs will ------- be completed, although no date has been set.\n(A) eventually\n(B) yesterday\n(C) formerly\n(D) last year",
+      "answer": "A",
+      "reason": "eventually는 미래의 궁극적 완료를 나타낸다.",
+      "part": "5",
+      "tags": [
+        "시간부사와 시제"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "시간부사와 시제 연습 5",
+      "mean": "시간부사와 시제",
+      "body": "Our staff are ------- reviewing the applications received this morning.\n(A) ago\n(B) currently\n(C) last year\n(D) yesterday",
+      "answer": "B",
+      "reason": "현재진행형에 현재 시점 부사가 적합하다.",
+      "part": "5",
+      "tags": [
+        "시간부사와 시제"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "변화 동사와 부사 연어 연습 1",
+      "mean": "변화 동사와 부사 연어",
+      "body": "Sales rose -------, from 100 units to 900 units in a month.\n(A) slightly\n(B) closely\n(C) dramatically\n(D) fairly",
+      "answer": "C",
+      "reason": "아홉 배 증가이므로 dramatically가 적합하다.",
+      "part": "5",
+      "tags": [
+        "변화 동사와 부사 연어"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "변화 동사와 부사 연어 연습 2",
+      "mean": "변화 동사와 부사 연어",
+      "body": "The company reduced its expenses -------, by just 0.1 percent.\n(A) dramatically\n(B) closely\n(C) quite\n(D) slightly",
+      "answer": "D",
+      "reason": "0.1%는 미미한 감소다.",
+      "part": "5",
+      "tags": [
+        "변화 동사와 부사 연어"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "변화 동사와 부사 연어 연습 3",
+      "mean": "변화 동사와 부사 연어",
+      "body": "The two departments work ------- together on product launches.\n(A) closely\n(B) dramatic\n(C) slight\n(D) former",
+      "answer": "A",
+      "reason": "work closely together는 긴밀히 협력한다는 표현이다.",
+      "part": "5",
+      "tags": [
+        "변화 동사와 부사 연어"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "변화 동사와 부사 연어 연습 4",
+      "mean": "변화 동사와 부사 연어",
+      "body": "Demand increased -------, doubling within a week.\n(A) slight\n(B) sharply\n(C) close\n(D) fair",
+      "answer": "B",
+      "reason": "sharply는 급격한 증가를 나타낸다.",
+      "part": "5",
+      "tags": [
+        "변화 동사와 부사 연어"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "변화 동사와 부사 연어 연습 5",
+      "mean": "변화 동사와 부사 연어",
+      "body": "The firm gradually expanded its operations as demand grew ------- over five consecutive years.\n(A) steady\n(B) steadiness\n(C) steadily\n(D) steadied",
+      "answer": "C",
+      "reason": "steadily는 지속적이고 꾸준한 증가를 수식한다.",
+      "part": "5",
+      "tags": [
+        "변화 동사와 부사 연어"
+      ],
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "number": "",
+      "book": "",
+      "test": ""
+    },
+    {
+      "kind": "practice",
+      "title": "인칭·재귀·소유대명사",
+      "mean": "인칭·재귀·소유대명사",
+      "body": "The director ------- signed the contract rather than delegating the task.\n(A) him\n(B) his\n(C) himself\n(D) he",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "C",
+      "reason": "강조 재귀대명사는 생략 가능하다.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "인칭·재귀·소유대명사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "인칭·재귀·소유대명사",
+      "mean": "인칭·재귀·소유대명사",
+      "body": "Please send all requests to Ms. Lee after speaking with -------.\n(A) she\n(B) her\n(C) hers\n(D) herself",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "B",
+      "reason": "전치사 with 뒤 목적격 her.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "인칭·재귀·소유대명사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "인칭·재귀·소유대명사",
+      "mean": "인칭·재귀·소유대명사",
+      "body": "Their quotation is higher than -------, which totals $500.\n(A) our\n(B) we\n(C) us\n(D) ours",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "D",
+      "reason": "ours는 our quotation을 대신한다.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "인칭·재귀·소유대명사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "인칭·재귀·소유대명사",
+      "mean": "인칭·재귀·소유대명사",
+      "body": "The technicians introduced ------- to the new supervisor.\n(A) themselves\n(B) their\n(C) they\n(D) theirs",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "A",
+      "reason": "주어와 목적어가 동일한 대상이다.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "인칭·재귀·소유대명사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "인칭·재귀·소유대명사",
+      "mean": "인칭·재귀·소유대명사",
+      "body": "The manager asked that the invoices be sent directly to -------.\n(A) he\n(B) his\n(C) him\n(D) himself",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "C",
+      "reason": "that절 주어 invoices와 다른 대상이므로 목적격.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "인칭·재귀·소유대명사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "부정대명사 수 일치",
+      "mean": "부정대명사 수 일치",
+      "body": "Several machines were inspected, but ------- require repairs.\n(A) each\n(B) everything\n(C) many\n(D) much",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "C",
+      "reason": "require와 일치하는 복수 대명사 many.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "부정대명사 수 일치"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "부정대명사 수 일치",
+      "mean": "부정대명사 수 일치",
+      "body": "------- who wishes to attend must register by Friday.\n(A) Those\n(B) Anyone\n(C) Them\n(D) Many",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "B",
+      "reason": "wishes는 단수 선행사 Anyone과 일치.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "부정대명사 수 일치"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "부정대명사 수 일치",
+      "mean": "부정대명사 수 일치",
+      "body": "Of the fifty applicants, ------- have the required license, so recruitment will continue.\n(A) nobody\n(B) each\n(C) much\n(D) few",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "D",
+      "reason": "few는 복수이며 거의 없다는 뜻.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "부정대명사 수 일치"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "부정대명사 수 일치",
+      "mean": "부정대명사 수 일치",
+      "body": "If ------- of the windows are open, the alarm will sound.\n(A) any\n(B) every\n(C) anything\n(D) each",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "A",
+      "reason": "any of + 복수명사와 are가 일치.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "부정대명사 수 일치"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "부정대명사 수 일치",
+      "mean": "부정대명사 수 일치",
+      "body": "------- who have completed training may operate the machine.\n(A) Everyone\n(B) Anyone\n(C) Those\n(D) Each",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "C",
+      "reason": "have와 일치하는 복수 선행사 Those.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "부정대명사 수 일치"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "수량 한정사",
+      "mean": "수량 한정사",
+      "body": "------- of the equipment must be inspected before use.\n(A) Every\n(B) Many\n(C) Both\n(D) All",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "D",
+      "reason": "불가산 equipment에는 all of the가 가능하다.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "수량 한정사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "수량 한정사",
+      "mean": "수량 한정사",
+      "body": "------- employees in the industry receive annual training.\n(A) Most of\n(B) Most\n(C) Almost\n(D) Every",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "B",
+      "reason": "Most는 복수명사를 직접 수식한다.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "수량 한정사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "수량 한정사",
+      "mean": "수량 한정사",
+      "body": "Almost ------- applicant submitted the required form.\n(A) every\n(B) many\n(C) most\n(D) both",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "A",
+      "reason": "almost every + 단수 가산명사.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "수량 한정사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "수량 한정사",
+      "mean": "수량 한정사",
+      "body": "The team received ------- useful information during the briefing.\n(A) several\n(B) many\n(C) a great deal of\n(D) each",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "C",
+      "reason": "information은 불가산 명사.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "수량 한정사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "수량 한정사",
+      "mean": "수량 한정사",
+      "body": "------- of our customers have renewed their subscriptions.\n(A) Every\n(B) Most\n(C) Almost\n(D) Much",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "B",
+      "reason": "most of + 소유격 + 복수명사.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "수량 한정사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "형용사 자리 및 품사",
+      "mean": "형용사 자리 및 품사",
+      "body": "The company plays an ------- role in local development.\n(A) actively\n(B) activation\n(C) activate\n(D) active",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "D",
+      "reason": "role을 수식하는 형용사 active.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "형용사 자리 및 품사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "형용사 자리 및 품사",
+      "mean": "형용사 자리 및 품사",
+      "body": "The schedule is ------- on the availability of the venue.\n(A) dependent\n(B) depend\n(C) dependence\n(D) dependably",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "A",
+      "reason": "be dependent on 구조.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "형용사 자리 및 품사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "형용사 자리 및 품사",
+      "mean": "형용사 자리 및 품사",
+      "body": "The staff provided a remarkably ------- response to the emergency.\n(A) effect\n(B) effectively\n(C) effective\n(D) effectiveness",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "C",
+      "reason": "부사 remarkably와 명사 response 사이 형용사.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "형용사 자리 및 품사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "형용사 자리 및 품사",
+      "mean": "형용사 자리 및 품사",
+      "body": "The equipment remains ------- throughout the maintenance period.\n(A) inaccessibility\n(B) inaccessible\n(C) inaccessibly\n(D) access",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "B",
+      "reason": "remain 뒤 상태를 나타내는 형용사.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "형용사 자리 및 품사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "형용사 자리 및 품사",
+      "mean": "형용사 자리 및 품사",
+      "body": "Only seats ------- to registered guests may be reserved online.\n(A) availability\n(B) avail\n(C) availably\n(D) available",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "D",
+      "reason": "available to 이하가 seats를 뒤에서 수식.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "형용사 자리 및 품사"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "형용사 어휘 및 문맥",
+      "mean": "형용사 어휘 및 문맥",
+      "body": "With orders doubling each month, the new business looks -------.\n(A) missing\n(B) promising\n(C) vacant\n(D) expired",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "B",
+      "reason": "주문 증가로 유망하다는 문맥.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "형용사 어휘 및 문맥"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "형용사 어휘 및 문맥",
+      "mean": "형용사 어휘 및 문맥",
+      "body": "Based on the latest poll, Ms. Park is the ------- winner of the election.\n(A) liken\n(B) likeness\n(C) likely\n(D) liking",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "C",
+      "reason": "likely는 winner를 수식하는 형용사.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "형용사 어휘 및 문맥"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "형용사 어휘 및 문맥",
+      "mean": "형용사 어휘 및 문맥",
+      "body": "The supplier is -------; it has delivered every order on time for five years.\n(A) dependent\n(B) missing\n(C) vacant\n(D) dependable",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "D",
+      "reason": "정시 배송 기록은 신뢰할 수 있다는 뜻의 dependable과 연결.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "형용사 어휘 및 문맥"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "형용사 어휘 및 문맥",
+      "mean": "형용사 어휘 및 문맥",
+      "body": "The technician provided ------- instructions listing every step of the repair.\n(A) detailed\n(B) missing\n(C) vacant\n(D) expired",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "A",
+      "reason": "모든 단계가 나열된 상세한 설명.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "형용사 어휘 및 문맥"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "형용사 어휘 및 문맥",
+      "mean": "형용사 어휘 및 문맥",
+      "body": "The warning was -------, arriving just before the storm reached the coast.\n(A) costly\n(B) vacant\n(C) timely\n(D) missing",
+      "part": "5",
+      "number": "",
+      "book": "",
+      "test": "",
+      "answer": "C",
+      "reason": "폭풍 직전 도착한 경고는 시기적절했다.",
+      "note": "창작 변형 문제 — 첨부 토익 자료의 취약 개념 기반. 원본 문제 번호 없음.",
+      "tags": [
+        "형용사 어휘 및 문맥"
+      ]
+    }
+  ]
+}
