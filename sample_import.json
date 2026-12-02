@@ -1,0 +1,58 @@
+{
+  "schema": "errorlab-import-v1",
+  "records": [
+    {
+      "kind": "words",
+      "title": "mandatory",
+      "mean": "의무적인",
+      "book": "가상 예시",
+      "test": "01",
+      "part": "5",
+      "number": "112",
+      "body": "mandatory training",
+      "tags": [
+        "연어·어휘"
+      ]
+    },
+    {
+      "kind": "errors",
+      "title": "사역동사 수동태",
+      "body": "The employees were made ------- the training program.\n(A) complete\n(B) to complete\n(C) completing\n(D) completed",
+      "book": "가상 예시",
+      "test": "01",
+      "part": "5",
+      "number": "112",
+      "mine": "C",
+      "answer": "B",
+      "result": "오답",
+      "mean": "be made + to부정사",
+      "reason": "능동태와 수동태의 목적격보어 구조가 다르다.",
+      "tags": [
+        "사역동사",
+        "수동태"
+      ]
+    },
+    {
+      "kind": "practice",
+      "title": "사역동사 변형",
+      "body": "The interns were made ------- the report.\n(A) finish\n(B) finishing\n(C) to finish\n(D) finished",
+      "answer": "C",
+      "reason": "be made + to부정사",
+      "part": "5",
+      "tags": [
+        "사역동사"
+      ]
+    },
+    {
+      "kind": "para",
+      "title": "complimentary refreshments",
+      "mean": "free snacks and drinks"
+    },
+    {
+      "kind": "lc",
+      "title": "Would you mind if I...",
+      "mean": "제가 ~해도 괜찮을까요?",
+      "note": "연음 복습"
+    }
+  ]
+}
