@@ -19,3 +19,26 @@ function renderAI(){const view=$('view');view.innerHTML=`<div class="panel"><h2>
 }
 
 function v4Audit(records,expected=''){let errors=records.filter(x=>x.kind==='errors'),keys=errors.map(x=>[x.test,x.number,x.result].map(norm).join('|')),dups=keys.filter((k,i)=>keys.indexOf(k)!==i),exp=expected.split(/\r?\n/).map(l=>l.trim()).filter(Boolean).map(l=>l.split('|').map(norm).join('|')),missing=exp.filter(k=>!keys.includes(k)),extra=exp.length?keys.filter(k=>!exp.includes(k)):[],q=records.filter(x=>['errors','practice'].includes(x.kind)),warnings=q.filter(x=>{let o=(x.body||'').match(/^\s*\([A-D]\)/gm)||[];return (x.part==='5'&&new Set(o.map(z=>z.trim())).size!==4)||(!/^[A-D]$/.test(x.answer||''))});return `오답·헷갈림 ${errors.length}개 / 변형 ${records.filter(x=>x.kind==='practice').length}개 / 개념 ${records.filter(x=>x.kind==='concepts').length}개\n입력 내 중복 ${dups.length}개${dups.length?' : '+dups.join(', '):''}\n형식 확인 필요 ${warnings.length}개${warnings.length?' : '+warnings.map(x=>x.title).join(', '):''}\n${exp.length?'기대 목록 누락 '+missing.length+'개: '+missing.join(', ')+' / 추가 '+extra.length+'개: '+extra.join(', '):'기대 목록 미입력: 누락 검사 생략'}\n원본 교재 및 정답의 내용 정확성은 자동 검증하지 않습니다.`}
+
+// Direct vocabulary import, using the same records and duplicate rules as AI import.
+function validateWordJSON(raw){
+ const rows=validateAI(raw);
+ if(!rows.length)throw Error('등록할 단어가 없습니다.');
+ if(rows.some(x=>x.kind!=='words'))throw Error('단어 전용 JSON만 선택해 주세요. 오답·개념은 AI 분석 가져오기를 사용하세요.');
+ return rows;
+}
+function wordImportPlan(rows,base,name,makeId=()=>id()){
+ const p=planAI(rows,base,makeId),batch=makeId();
+ for(const [key,x] of Object.entries(p.out.items))if(!Object.hasOwn(base.items,key)){x.importBatch=batch;x.importName=name;x.importAt=now()}
+ const payload=JSON.stringify(p.out),bytes=new TextEncoder().encode(payload).length;
+ if(bytes>900000)throw Error(`저장 한도 초과 예상 (${Math.ceil(bytes/1024)}KB). 기존 기록을 백업하고 저장 용량을 확인하세요. 데이터는 변경되지 않았습니다.`);
+ return {...p,payload,bytes};
+}
+function wordJsonImport(){
+ const owner=profile;
+ modal(`<h2>단어 JSON 가져오기</h2><p>단어 전용 파일을 선택하면 자동으로 검토합니다. 기존 오답과 학습 이력은 유지합니다.</p><label>JSON 파일<input id="wjFile" type="file" accept=".json,application/json"></label><div id="wjPreview" class="pre" role="status">파일을 선택하세요.</div><div class="row" style="position:sticky;bottom:0;background:var(--panel);padding:10px 0"><button class="primary" id="wjCommit" disabled>단어 등록하기</button><button id="wjClose">닫기</button></div>`);
+ let rows=null,name='',seq=0;const file=$('wjFile'),preview=$('wjPreview'),commit=$('wjCommit');
+ $('wjClose').onclick=()=>$('modal').close();
+ file.onchange=async()=>{const current=++seq;rows=null;commit.disabled=true;preview.textContent='파일 확인 중…';try{const f=file.files[0];if(!f){preview.textContent='파일을 선택하세요.';return}if(f.size>5000000)throw Error('5MB 이하 파일을 선택하세요.');const parsed=validateWordJSON(JSON.parse((await f.text()).replace(/^\uFEFF/,'')));if(current!==seq||!$('modal').open)return;if(profile!==owner)throw Error('계정이 바뀌었습니다. 창을 닫고 다시 시도하세요.');const p=wordImportPlan(parsed,data,f.name);rows=parsed;name=f.name;preview.textContent=`총 ${rows.length}개 · 신규 ${p.stats.added} · 출처/빈 항목 보완 ${p.stats.merged} · 중복 제외 ${p.stats.skipped}\n저장 예상 크기 ${Math.ceil(p.bytes/1024)}KB\n\n미리보기 (최대 10개)\n`+rows.slice(0,10).map(x=>`${x.title} — ${x.mean}`).join('\n');commit.disabled=!(p.stats.added||p.stats.merged);if(commit.disabled)preview.textContent+='\n이미 등록된 단어입니다.'}catch(e){if(current===seq)preview.textContent='검토 실패: '+e.message}};
+ commit.onclick=()=>{if(!rows||commit.disabled)return;commit.disabled=true;try{if(profile!==owner)throw Error('계정이 바뀌었습니다. 다시 시도하세요.');const p=wordImportPlan(rows,data,name);localStorage.setItem('errorlab:'+profile,p.payload);data=p.out;persist();$('modal').close();filter='';render();notify(`단어 등록 완료: 신규 ${p.stats.added} · 보완 ${p.stats.merged} · 중복 제외 ${p.stats.skipped}`)}catch(e){preview.textContent='등록 실패: '+e.message;commit.disabled=false}};
+}
