@@ -11,7 +11,7 @@ const btn=(p,t,fn,cls)=>{let b=el('button',t,cls);b.type='button';b.onclick=()=>
 const panel=p=>{let e=el('section',undefined,'panel');p.append(e);return e};
 const row=p=>{let e=el('div',undefined,'row');p.append(e);return e};
 const current=()=>data.scores[active];let active='',side='all',only='all',owner=profile,printURLs=[];
-function commit(next,who=profile){if(who!==profile)throw Error('계정이 변경됐습니다. 다시 열어 주세요.');localStorage.setItem('errorlab:'+who,JSON.stringify(next));data=next;try{window.errorLabCloudSave?.(data)}catch(e){notify('로컬 저장 완료 · 클라우드 저장 호출 실패')} }
+function commit(next,who=profile){if(who!==profile)throw Error('계정이 변경됐습니다. 다시 열어 주세요.');window.el72Storage.setItem('errorlab:'+who,JSON.stringify(next));data=next;try{window.errorLabCloudSave?.(data)}catch(e){notify('로컬 저장 완료 · 클라우드 저장 호출 실패')} }
 function update(obj,who=profile){let fresh=data.items[obj.id];if(fresh?.deleted)throw Error('삭제된 오답입니다.');let x={...fresh,...obj,updated:now()};commit({...data,items:{...data.items,[x.id]:x}},who);return x}
 function parseNums(raw){let out=new Set();for(let token of raw.trim().split(/[\s,;，]+/).filter(Boolean)){let m=token.match(/^(\d+)(?:[-~–](\d+))?$/);if(!m)throw Error('문제 번호를 확인하세요: '+token);let a=+m[1],b=+(m[2]||m[1]);if(!valid(a)||!valid(b)||a>b)throw Error('문제 번호는 1~200 범위입니다: '+token);for(let i=a;i<=b;i++)out.add(i)}return [...out]}
 function attachmentOp(mode,fn){return dbOpen().then(db=>new Promise((res,rej)=>{let t=db.transaction('files',mode),r=fn(t.objectStore('files'));t.oncomplete=()=>{db.close();res(r?.result)};t.onabort=t.onerror=()=>{db.close();rej(t.error||Error('파일 저장 실패'))}}))}

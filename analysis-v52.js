@@ -2,8 +2,8 @@
 let el52Sessions = new Map();
 let el52Latest = new Map();
 const el52Key=()=> 'errorlab-analysis52:'+profile;
-function el52Read(){try{let a=JSON.parse(localStorage.getItem(el52Key())||'[]');return Array.isArray(a)?a:[]}catch{return []}}
-function el52Record(menu,row,session){let r={...row,메뉴:menu,at:now()};let a=el52Read();a.push(r);try{localStorage.setItem(el52Key(),JSON.stringify(a))}catch{notify('분석 기록 저장 공간 부족 · 이번 학습 프롬프트는 복사 가능')}let k=profile+'|'+session;el52Latest.set(profile,session);if(!el52Sessions.has(k))el52Sessions.set(k,[]);el52Sessions.get(k).push(r);return r}
+function el52Read(){try{let a=JSON.parse(window.el72Storage.getItem(el52Key())||'[]');return Array.isArray(a)?a:[]}catch{return []}}
+function el52Record(menu,row,session){let r={...row,메뉴:menu,at:now()};let a=el52Read();a.push(r);try{window.el72Storage.setItem(el52Key(),JSON.stringify(a))}catch{notify('분석 기록 저장 공간 부족 · 이번 학습 프롬프트는 복사 가능')}let k=profile+'|'+session;el52Latest.set(profile,session);if(!el52Sessions.has(k))el52Sessions.set(k,[]);el52Sessions.get(k).push(r);return r}
 function el52Rows(s){return el52Sessions.get(profile+'|'+s)||[]}
 function el52Weak(r){return r.correct===false||['unsure','guess'].includes(r.conf)||['weak','miss'].includes(r.자기평가)}
 function el52Item(x){return {출처:source(x),문제:x.body||x.title||'',뜻:x.mean||'',정답:x.answer||x.mean||'',태그:x.tags||[],기존해설:[x.reason,x.detail1,x.detail2,x.note].filter(Boolean).join('\n'),기록ID:x.id}}
